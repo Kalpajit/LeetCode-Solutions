@@ -411,6 +411,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0166-fraction-to-recurring-decimal](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0189-rotate-array](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
+| [0231-power-of-two](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## Backtracking
 |  |
 | ------- |
@@ -490,6 +491,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0060-permutation-sequence](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0060-permutation-sequence/) | Hard |
 | [0143-reorder-list](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0143-reorder-list/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0231-power-of-two](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -503,6 +505,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0190-reverse-bits](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0201-bitwise-and-of-numbers-range](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
+| [0231-power-of-two](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## Sliding Window
 |  |
 | ------- |
