@@ -215,6 +215,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0146-lru-cache](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0155-min-stack](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0225-implement-stack-using-queues](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0745-prefix-and-suffix-search](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0745-prefix-and-suffix-search/) | Hard |
 ## Trie
 |  |
@@ -523,6 +524,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0225-implement-stack-using-queues](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 ## Combinatorics
 |  |
@@ -688,4 +690,8 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0193-valid-phone-numbers](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0193-valid-phone-numbers/) | Easy |
 | [0194-transpose-file](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0194-transpose-file/) | Medium |
 | [0195-tenth-line](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0195-tenth-line/) | Easy |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
