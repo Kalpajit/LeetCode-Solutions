@@ -217,6 +217,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0155-min-stack](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0745-prefix-and-suffix-search](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0745-prefix-and-suffix-search/) | Hard |
 ## Trie
 |  |
@@ -529,6 +530,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0155-min-stack](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 ## Combinatorics
 |  |
@@ -698,4 +700,5 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Kalpajit/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
